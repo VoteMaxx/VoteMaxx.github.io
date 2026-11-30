@@ -1,89 +1,325 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-GB">
   <head>
-    <title>Maxx Turing - Islington Activist</title>
     <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, user-scalable=no"
-    />
+    <title>Maxx Turing - Islington Activist</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Maxx Turing - community activist and Liberal Democrat campaigner in Islington."
+      content="Maxx Turing - community activist and Liberal Democrat campaigner in Islington. An archive of the 2022 local election campaign."
     />
     <meta name="author" content="Maxx Turing" />
-    <meta name="keywords" content="" />
+    <link rel="canonical" href="https://votemaxx.com/" />
 
-    <!-- MS, fb & Whatsapp -->
-
-    <!-- MS Tile - for Microsoft apps-->
-    <meta
-      name="msapplication-TileImage"
-      content="https://votemaxx.com/maxx-turing.png"
-    />
-
-    <!-- fb & Whatsapp -->
-
-    <!-- Site Name, Title, and Description to be displayed -->
+    <!-- Link previews (Facebook, WhatsApp, X, LinkedIn, iMessage) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://votemaxx.com/" />
     <meta property="og:site_name" content="Maxx Turing - Islington Activist" />
     <meta property="og:title" content="Maxx Turing - Islington Activist" />
     <meta
       property="og:description"
-      content="Maxx Turing - community activist and Liberal Democrat campaigner in Islington."
+      content="Maxx Turing - community activist and Liberal Democrat campaigner in Islington. An archive of the 2022 local election campaign."
     />
-
-    <!-- Image to display -->
-    <meta
-      property="og:image:secure_url"
-      content="https://votemaxx.com/maxx-turing.png"
-    />
-
-    <!-- No need to change anything here -->
-    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:image" content="https://votemaxx.com/maxx-turing.png" />
     <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="512" />
+    <meta property="og:image:height" content="512" />
+    <meta property="og:image:alt" content="Portrait of Maxx Turing" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:site" content="@VoteMaxx" />
 
-    <!-- Size of image. Any size up to 300. Anything above 300px will not work in WhatsApp -->
-    <meta property="og:image:width" content="300" />
-    <meta property="og:image:height" content="300" />
-
-    <!-- Website to visit when clicked in fb or WhatsApp-->
-    <meta property="og:url" content="https://votemaxx.com" />
-
-    <link rel="stylesheet" href="assets/css/main.css" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <!-- Icons -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="msapplication-TileColor" content="#da532c" />
+    <meta
+      name="msapplication-TileImage"
+      content="https://votemaxx.com/maxx-turing.png"
+    />
     <meta name="theme-color" content="#ffffff" />
-    <!-- <script src="assets/js/jquery.min.js"></script> -->
-    <!-- <script src="assets/js/getaddress.min.js"></script> -->
-    <!-- <script src="https://cdn.getaddress.io/scripts/jquery.getAddress-4.0.0.min.js"></script> -->
 
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-GTFVMKEY2B"
-    ></script>
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <style>
+      /* Boxed section headings (previously repeated inline on every h2). */
+      .section-title {
+        font-size: x-large;
+        background-color: #fff;
+        padding: 35px;
+        border: 10px solid #151721;
+        margin-right: -10px;
+      }
+      /* White card behind a section photo, and its caption. */
+      .photo-card {
+        background-color: #fff;
+        padding: 20px;
+      }
+      .photo-card .image.main {
+        margin: 0;
+      }
+      .photo-caption {
+        font-style: italic;
+        text-align: center;
+        background-color: #fff;
+        padding: 0 10px 20px 10px;
+      }
+      /* Call-to-action links styled as the template's buttons. They follow
+         the column's alignment: right in the left-hand column on wide
+         screens, left everywhere else. */
+      .cta-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px 10px;
+        justify-content: flex-start;
+        margin: 10px 0 45px 0;
+      }
+      #wrapper section > header .cta-group,
+      #wrapper section > footer .cta-group {
+        justify-content: flex-end;
+      }
+      @media screen and (max-width: 1152px) {
+        #wrapper section > header .cta-group,
+        #wrapper section > footer .cta-group {
+          justify-content: flex-start;
+        }
+      }
+      .button.cta {
+        min-width: 194px;
+      }
+      /* The legally required imprint was 25% black: unreadable. */
+      #wrapper .copyright {
+        color: rgba(21, 23, 33, 0.75);
+      }
+      #wrapper .copyright p {
+        margin: 0 0 1rem 0;
+      }
+      @media screen and (min-width: 1153px) {
+        #wrapper .copyright {
+          padding-bottom: 3rem;
+        }
+      }
+
+      /* Archive notice at the top of the page. */
+      .archive-note {
+        position: relative;
+        z-index: 10;
+        margin: 0;
+        padding: 0.9rem 1.5rem;
+        background-color: #151721;
+        color: #fff;
+        font-size: 0.9rem;
+        line-height: 1.7;
+        text-align: center;
+      }
+      .archive-note strong {
+        color: #fff;
+        font-weight: 600;
+      }
+      .archive-note a {
+        color: #faa61a;
+        white-space: nowrap;
+      }
+      .archive-note a:hover {
+        color: #fff;
+      }
+
+      /* Analytics notice and Cookie settings dialog (assets/js/cookie-settings.js).
+         The template styles every button, checkbox and label, so each piece
+         undoes the parts that would get in the way. */
+      .ga-opt {
+        all: unset;
+        cursor: pointer;
+        color: #072f5f;
+        border-bottom: 1px dotted;
+      }
+      .ga-opt:hover,
+      .ga-opt:active {
+        color: #f95f53 !important;
+        background: none;
+        box-shadow: none;
+        border-bottom-color: transparent;
+      }
+      .ga-opt:focus-visible,
+      .cookie-x:focus-visible {
+        outline: 2px solid #072f5f;
+        outline-offset: 2px;
+      }
+      .cookie-dlg {
+        max-width: 440px;
+        width: calc(100% - 32px);
+        padding: 26px 24px 22px;
+        border: 10px solid #151721;
+        background: #fff;
+        color: #151721;
+        box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.5);
+      }
+      .cookie-dlg::backdrop {
+        background: rgba(21, 23, 33, 0.6);
+      }
+      .cookie-dlg form {
+        margin: 0;
+      }
+      .cookie-dlg h3 {
+        margin: 0 0 12px;
+      }
+      .cookie-dlg p {
+        margin: 0 0 16px;
+        font-size: 0.85rem;
+        line-height: 1.7;
+      }
+      .cookie-dlg strong {
+        font-weight: 600;
+      }
+      .cookie-dlg .cookie-fine {
+        font-size: 0.75rem;
+        color: rgba(21, 23, 33, 0.75);
+        margin: 14px 0 18px;
+      }
+      .cookie-x {
+        all: unset;
+        position: absolute;
+        top: 8px;
+        right: 14px;
+        font-size: 28px;
+        line-height: 1;
+        cursor: pointer;
+        color: rgba(21, 23, 33, 0.6);
+      }
+      .cookie-x:hover,
+      .cookie-x:active {
+        color: #151721 !important;
+        background: none;
+        box-shadow: none;
+      }
+      .cookie-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin: 0;
+        padding: 14px 0;
+        border-top: 1px solid #e3e4e8;
+        border-bottom: 1px solid #e3e4e8;
+        cursor: pointer;
+        font-family: inherit;
+        font-size: 0.9rem;
+        font-weight: 300;
+        letter-spacing: 0;
+        line-height: 1.5;
+        text-transform: none;
+      }
+      .cookie-row span {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+      }
+      .cookie-row b {
+        color: #151721;
+        font-weight: 600;
+      }
+      .cookie-row small {
+        font-family: ui-monospace, Menlo, Consolas, monospace;
+        font-size: 0.7rem;
+        color: rgba(21, 23, 33, 0.75);
+      }
+      .cookie-row input {
+        appearance: none;
+        -webkit-appearance: none;
+        display: block;
+        float: none;
+        opacity: 1;
+        z-index: auto;
+        margin: 0;
+        flex: none;
+        width: 44px;
+        height: 24px;
+        border-radius: 999px;
+        background: #8a8c96;
+        position: relative;
+        cursor: pointer;
+        transition: background 0.2s;
+      }
+      .cookie-row input::after {
+        content: '';
+        position: absolute;
+        top: 3px;
+        left: 3px;
+        width: 18px;
+        height: 18px;
+        border-radius: 50%;
+        background: #fff;
+        transition: transform 0.2s;
+      }
+      .cookie-row input:checked {
+        background: #072f5f;
+      }
+      .cookie-row input:checked::after {
+        transform: translateX(20px);
+      }
+      .cookie-row input:focus-visible {
+        outline: 2px solid #072f5f;
+        outline-offset: 3px;
+      }
+      .cookie-btns {
+        display: flex;
+        justify-content: flex-end;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .cookie-row input,
+        .cookie-row input::after {
+          transition: none;
+        }
+      }
+    </style>
+
+    <!-- Google tag (gtag.js) - Google Analytics.
+         Visitors can switch it off in the footer's "Cookie settings" dialog
+         (assets/js/cookie-settings.js), which stores "ga-consent" = "denied".
+         Advertising storage and Google signals stay off. -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag() {
         dataLayer.push(arguments);
       }
+      var gaOff = false;
+      try {
+        gaOff = localStorage.getItem('ga-consent') === 'denied';
+      } catch (e) {}
+      gtag('consent', 'default', {
+        analytics_storage: gaOff ? 'denied' : 'granted',
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+      });
       gtag('js', new Date());
-
-      gtag('config', 'G-GTFVMKEY2B');
+      gtag('config', 'G-GTFVMKEY2B', {
+        allow_google_signals: false,
+        allow_ad_personalization_signals: false,
+      });
     </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-GTFVMKEY2B"
+    ></script>
     <script
       src="https://kit.fontawesome.com/b1e915df92.js"
       crossorigin="anonymous"
     ></script>
   </head>
   <body class="is-preload">
+    <p class="archive-note" role="note">
+      <strong>Archive:</strong> this is my campaign site from the 5 May 2022
+      Islington local elections, kept as it was. The dates and deadlines on it
+      have passed.
+      <a href="/2022-results/">See the 2022 results</a> ·
+      <a href="https://maxxturing.com">What I'm doing now</a>
+    </p>
     <div id="wrapper">
       <section class="intro">
         <header>
-          <!-- <h1><span style="color: #072f5f; -webkit-text-stroke-width: 2px; -webkit-text-stroke-color: #151721";>Vote Maxx</span><br><span style="font-size: smaller;">for councillor<br>Bunhill, EC1</span><br><span style="color: #f95f53; -webkit-text-stroke-width: 2px; -webkit-text-stroke-color: #072f5f";>Thu, 6 May</span></h1> -->
           <h1>
             <span style="font-size: 0.92em">Maxx Turing</span>
             <br />
@@ -94,59 +330,35 @@
             <span style="font-size: 0.79em">campaigner in</span>
             <br />
             <span style="font-size: 1.22em">Islington</span>
-            <br />
-            <span
-              style="
-                color: #f95f53;
-                -webkit-text-stroke-width: 2px;
-                -webkit-text-stroke-color: #072f5f;
-              "
-              ;
-            ></span>
           </h1>
 
-          <a
-            style="margin: 0px 10px 0px 0px"
-            target="_blank"
-            href="https://register.votemaxx.com/"
-          >
-            <button
-              style="width: 194px; margin: 10px 0px 10px 0px"
-              class="btn btn-primary btn-xl text-uppercase"
+          <div class="cta-group">
+            <a
+              class="button cta"
+              target="_blank"
+              href="https://register.votemaxx.com/"
+              >Register to Vote</a
             >
-              Register to Vote
-            </button>
-          </a>
-          <a
-            style="margin: 0px 0px 0px 0px"
-            target="_blank"
-            href="https://donate.votemaxx.com/"
-          >
-            <button
-              style="width: 194px; margin: 10px 0px 10px 0px"
-              class="btn btn-primary btn-xl text-uppercase"
+            <a
+              class="button cta"
+              target="_blank"
+              href="https://donate.votemaxx.com/"
+              >Donate to Maxx</a
             >
-              Donate to Maxx
-            </button>
-          </a>
-          <br /><br />
+          </div>
           <ul class="items">
-            <!-- <li>
-              <h3>Call Maxx <i class="fas fa-phone"></i></h3>
-              <a href="tel:#"></a>
-            </li> -->
             <li>
-              <h3>Email Maxx <i class="far fa-envelope"></i></h3>
+              <h3>Email Maxx <i class="far fa-envelope" aria-hidden="true"></i></h3>
               <a href="mailto:yes@votemaxx.com">yes@votemaxx.com</a>
             </li>
           </ul>
 
-          <h3>Follow Maxx <i class="fas fa-hashtag"></i></h3>
+          <h3>Follow Maxx <i class="fas fa-hashtag" aria-hidden="true"></i></h3>
 
           <ul class="icons">
             <li>
-              <a target="_blank" href="https://x.com/VoteMaxx" class="icon"
-                ><i class="fa-brands fa-x-twitter"></i
+              <a target="_blank" href="https://x.com/VoteMaxx" class="icon" aria-label="Maxx on X"
+                ><i class="fa-brands fa-x-twitter" aria-hidden="true"></i
                 ><span class="label">X</span></a
               >
             </li>
@@ -155,7 +367,8 @@
                 target="_blank"
                 href="https://www.instagram.com/VoteMaxx/"
                 class="icon"
-                ><i class="fa-brands fa-instagram"></i
+                aria-label="Maxx on Instagram"
+                ><i class="fa-brands fa-instagram" aria-hidden="true"></i
                 ><span class="label">Instagram</span></a
               >
             </li>
@@ -164,51 +377,45 @@
                 target="_blank"
                 href="https://www.facebook.com/VoteMaxx/"
                 class="icon"
-                ><i class="fa-brands fa-facebook-f"></i
+                aria-label="Maxx on Facebook"
+                ><i class="fa-brands fa-facebook-f" aria-hidden="true"></i
                 ><span class="label">Facebook</span></a
               >
             </li>
           </ul>
 
           <ul class="actions">
-            <li><a href="#intro" class="arrow scrolly grow"></a></li>
+            <li>
+              <a href="#intro" class="arrow scrolly grow" aria-label="Scroll down"></a>
+            </li>
           </ul>
         </header>
         <div class="content">
           <span class="image fill" data-position="center"
-            ><img src="images/maxx-turing-portrait.webp" alt=""
+            ><img
+              src="images/maxx-turing-portrait.webp"
+              alt="Maxx Turing smiling in a yellow raincoat, holding a Liberal Democrats clipboard"
+              fetchpriority="high"
           /></span>
         </div>
       </section>
 
       <section id="intro">
         <header>
-          <h2
-            style="
-              font-size: x-large;
-              background-color: white;
-              padding: 35px;
-              border: #151721 solid 10px;
-              margin-right: -10px;
-              margin: -10px;
-            "
-          >
-            🙌 🗳️ ✅<br />I'm Running in the 2022 Islington Local Elections
+          <h2 class="section-title" style="margin: -10px">
+            <span aria-hidden="true">🙌 🗳️ ✅<br /></span>I'm Running in the
+            2022 Islington Local Elections
           </h2>
           <br />
-          <div style="background-color: white; padding: 20px">
-            <span class="image main" style="margin: 0px"
-              ><img src="images/launch.webp" alt=""
+          <div class="photo-card">
+            <span class="image main"
+              ><img
+                src="images/launch.webp"
+                alt="Terry Stacy, Kate Pothalingam and Maxx Turing wearing Liberal Democrat rosettes on an Islington street"
+                loading="lazy"
             /></span>
           </div>
-          <p
-            style="
-              font-style: italic;
-              text-align: center;
-              background-color: white;
-              padding: 0px 10px 20px 10px;
-            "
-          >
+          <p class="photo-caption">
             St Mary's & St James' candidates Terry Stacy, Kate Pothalingam and
             Maxx Turing.
           </p>
@@ -249,77 +456,24 @@
             src="https://platform.twitter.com/widgets.js"
             charset="utf-8"
           ></script>
-          <!-- <iframe src="https://www.google.com/maps/d/embed?mid=1-6_UrSq67yRwDO4iF_nBfjvYI9oTnH10" width="100%" height="480"></iframe> -->
-          <!-- <h5>Maxx Turing:</h5>
-							<blockquote>
-								Claudia Webbe has been an absent councillor since December 2019 when she was elected MP of Leicester East - more than 100 miles away! It is an absolute disgrace that the local Islington Labour Party has stood back and watched this situation unfold as Webbe continued to neglect Bunhill whilst collecting her tax-payer funded allowance for the last 15 months.
-								<br><br>The local Labour Party continues to take the people of Bunhill for granted. It is time we elect a hard-working, local councillor that this community needs and deserves.
-							</blockquote>
-							<p>Here's why you should vote for me:</p>
-							<ol style="font-size: x-large;">
-								<a href="#local" class="scrolly"><li>I'm <span style="font-weight: bold; border-bottom: dotted 1px;">a local champion for local people</span>.</li></a>
-								<a href="#labour" class="scrolly"><li>Islington Labour are <span style="font-weight: bold; border-bottom: dotted 1px;">taking you for granted</span>.</li></a>
-								<a href="#safe" class="scrolly"><li>I will <span style="font-weight: bold; border-bottom: dotted 1px;">make Bunhill safe</span> for you and your family.</li></a>
-								<a href="#care" class="scrolly"><li>I will <span style="font-weight: bold; border-bottom: dotted 1px;">care for Bunhill's environment</span>.</li></a>
-							</ol> -->
         </div>
       </section>
 
-      <!-- <section id="intro">
-						<header>
-							<h2 style="font-size: x-large; background-color: white; padding: 35px; border: #151721 solid 10px; margin-right: -10px; margin: -10px;">🙌 🗳️ ✅<br>I Ran In The Local By-election On Thu 6 May 2021</h2>
-						</header> -->
-      <!-- <div class="content" style="font-size: large;"> -->
-      <!-- <div id="video" style="background-color: #151721;"> -->
-      <!-- <iframe style="margin: 0;" width="100%" height="390" src="https://www.youtube.com/embed/Js-6izZJj_I?rel=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
-      <!-- <p style="font-style: italic; text-align: center; width:100%; background-color: #151721; color: white; padding: 10px 10px 20px 10px;">
-									Knife crime shouldn't be a 'normal' part of everyday life. We need councillors actively working to solve the root causes of these difficult issues.
-								</p> -->
-      <!-- </div> -->
-      <!-- <br> -->
-      <!-- <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/COlKrW8rCwy/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="13" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);"><div style="padding:16px;"> <a href="https://www.instagram.com/p/COlKrW8rCwy/?utm_source=ig_embed&amp;utm_campaign=loading" style=" background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;" target="_blank"> <div style=" display: flex; flex-direction: row; align-items: center;"> <div style="background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 40px; margin-right: 14px; width: 40px;"></div> <div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center;"> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 100px;"></div> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 60px;"></div></div></div><div style="padding: 19% 0;"></div> <div style="display:block; height:50px; margin:0 auto 12px; width:50px;"><svg width="50px" height="50px" viewBox="0 0 60 60" version="1.1" xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g transform="translate(-511.000000, -20.000000)" fill="#000000"><g><path d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"></path></g></g></g></svg></div><div style="padding-top: 8px;"> <div style=" color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;"> View this post on Instagram</div></div><div style="padding: 12.5% 0;"></div> <div style="display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;"><div> <div style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);"></div> <div style="background-color: #F4F4F4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;"></div> <div style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);"></div></div><div style="margin-left: 8px;"> <div style=" background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 20px; width: 20px;"></div> <div style=" width: 0; height: 0; border-top: 2px solid transparent; border-left: 6px solid #f4f4f4; border-bottom: 2px solid transparent; transform: translateX(16px) translateY(-4px) rotate(30deg)"></div></div><div style="margin-left: auto;"> <div style=" width: 0px; border-top: 8px solid #F4F4F4; border-right: 8px solid transparent; transform: translateY(16px);"></div> <div style=" background-color: #F4F4F4; flex-grow: 0; height: 12px; width: 16px; transform: translateY(-4px);"></div> <div style=" width: 0; height: 0; border-top: 8px solid #F4F4F4; border-left: 8px solid transparent; transform: translateY(-4px) translateX(8px);"></div></div></div> <div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center; margin-bottom: 24px;"> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 224px;"></div> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 144px;"></div></div></a><p style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;"><a href="https://www.instagram.com/p/COlKrW8rCwy/?utm_source=ig_embed&amp;utm_campaign=loading" style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none;" target="_blank">A post shared by Maxx Turing - Islington Activist (@votemaxx)</a></p></div></blockquote> <script async src="//www.instagram.com/embed.js"></script> -->
-      <!-- <p><strong>Following the mid-term resignation of Cllr Claudia Webbe on Mon, 22 Mar 2021, one Bunhill councillor seat is now up for election on Thu, 6 May 2021. I would love your support. 🙏</strong></p> -->
-      <!-- <h5>Maxx Turing:</h5>
-							<blockquote>
-								Claudia Webbe has been an absent councillor since December 2019 when she was elected MP of Leicester East - more than 100 miles away! It is an absolute disgrace that the local Islington Labour Party has stood back and watched this situation unfold as Webbe continued to neglect Bunhill whilst collecting her tax-payer funded allowance for the last 15 months.
-								<br><br>The local Labour Party continues to take the people of Bunhill for granted. It is time we elect a hard-working, local councillor that this community needs and deserves.
-							</blockquote> -->
-      <!-- <p>Here's why you should vote for me:</p>
-							<ol style="font-size: x-large;">
-								<a href="#local" class="scrolly"><li>I'm <span style="font-weight: bold; border-bottom: dotted 1px;">a local champion for local people</span>.</li></a>
-								<a href="#labour" class="scrolly"><li>Islington Labour are <span style="font-weight: bold; border-bottom: dotted 1px;">taking you for granted</span>.</li></a>
-								<a href="#safe" class="scrolly"><li>I will <span style="font-weight: bold; border-bottom: dotted 1px;">make Bunhill safe</span> for you and your family.</li></a>
-								<a href="#care" class="scrolly"><li>I will <span style="font-weight: bold; border-bottom: dotted 1px;">care for Bunhill's environment</span>.</li></a>
-							</ol> -->
-      <!-- </div> -->
-      <!-- </section> -->
-
       <section id="local">
         <header>
-          <h2
-            style="
-              font-size: x-large;
-              background-color: white;
-              padding: 35px;
-              border: #151721 solid 10px;
-              margin-right: -10px;
-            "
-          >
-            🧑‍🤝‍🧑 👑 👪<br />A Local Champion For Local People.
+          <h2 class="section-title">
+            <span aria-hidden="true">🧑‍🤝‍🧑 👑 👪<br /></span>A Local Champion For
+            Local People.
           </h2>
-          <div style="background-color: white; padding: 20px">
-            <span class="image main" style="margin: 0"
-              ><img src="images/group-photo.webp" alt=""
+          <div class="photo-card">
+            <span class="image main"
+              ><img
+                src="images/group-photo.webp"
+                alt="Maxx with a group of Islington Liberal Democrat activists, smiling in a park"
+                loading="lazy"
             /></span>
           </div>
-          <p
-            style="
-              font-style: italic;
-              text-align: center;
-              background-color: white;
-              padding: 0px 10px 20px 10px;
-            "
-          >
+          <p class="photo-caption">
             Maxx with a group of Islington Liberal Democrat activists.
           </p>
         </header>
@@ -351,128 +505,24 @@
               lot of time working around the Old St / Silicon Roundabout area.
             </li>
           </ul>
-          <!-- <p style="font-size: x-large;"><strong>I'm the local representative that Islington needs and deserves.</strong></p> -->
-          <!-- <p>The other candidates don't have the passion for the local area that I do. Labour's candidate lives in Highbury - a 1h walk away from our area!</p> -->
-          <ul class="feature-icons">
-            <!-- <li style="background-color: #DC241f; padding: 30px; margin: 0;">
-									<div style="background-color: white; padding: 5%;">
-										🌹 Labour Candidate<br>Valerie Bossman-Quarshie<br>Based: Highbury (N5)<br><span style="font-weight: bold">❌ Not in Bunhill</span>
-									</div>
-								</li>
-								<li style="background-color: #0087DC; padding: 30px; margin: 0;">
-									<div style="background-color: white; padding: 5%;">
-										🌳 Conservative Candidate<br>Zak Vora<br>Based: Essex Road (N1)<br><span style="font-weight: bold;">❌ Not in Bunhill</span>
-									</div>
-								</li> -->
-            <!-- <li style="background-color: #FAA61A; padding: 30px 75px 0px 75px; margin: 0; ">
-									<img src="images/liberal-democrats-charcoal-bird-logo.png" style="width:100%"; alt="Liberal Democrats Charcoal Bird Logo" />
-								</li>					
-								<li style="background-color: #FAA61A; padding: 30px; margin: 0;">
-									<div style="background-color: white; padding: 5%;">
-										🕊 Liberal Democrat Campaigner<br>Maxx Turing<br>Based: Percival St Estate (EC1)<br><span style="font-weight: bold;">✅ Lives in Bunhill<br>✅ Works in Bunhill<br>✅ Council leaseholder</span>
-									</div>
-								</li> -->
-          </ul>
         </div>
       </section>
 
-      <!-- <section id="labour">
-						<header>
-							<h2 style="font-size: x-large; background-color: white; padding: 35px; border: #151721 solid 10px; margin-right: -10px;">😥 😞 😭<br>Labour Has Let You Down.</h2>
-							<span class="image main" style="margin: 0"><img src="images/claudia-webbe-harrassment-trial.jpg" alt="Claudia Webbe Harrassment Trial" /></span>
-							<p style="font-style: italic; text-align: center; background-color: white; padding: 0px 10px 20px 10px;">Former Labour Cllr Claudia Webbe was charged with the crime of harrassment at Westminster Magistrates' Court on 13 Oct 2021.</p>
-						</header>
-						<div class="content">
-							<p style="font-size: x-large;"><strong>The local Islington Labour party are taking you for granted</strong>.</p>
-							<ul class="feature-icons">
-								<li class="icon solid fa-pound-sign"><b>Wasting Your Money</b><br>Labour overspent £6.4 million on the Bunhill 2 Energy Centre. Labour waste your hard-earned money and increase your council tax!<br><a target="_blank" href="http://islingtontribune.com/article/tube-heating-plans-6-4m-overspend">Learn more</a>.</li>
-								<li class="icon solid fa-thumbs-down"><b>Not Doing Their Job</b><br>Former Labour Cllr Claudia Webbe was taking thousands in payments from the council whilst publicly declaring she was barely doing any work for over a year.<br><a target="_blank" href="https://order-order.com/2021/03/24/claudia-webbe-finally-resigns/">Learn more</a>.</li>
-								<li class="icon solid fa-balance-scale"><b>Broke The Code Of Conduct</b><br>Former Labour Cllr Claudia Webbe was found to have breached the code of conduct for MPs by not declaring payments from Islington Council to Parliament.<br><a target="_blank" href="https://www.leicestermercury.co.uk/news/leicester-news/leicester-east-mp-claudia-webbe-5004445">Learn more</a>.</li>
-								<li class="icon solid fa-gavel"><b>Criminal Charge For Harassment</b><br>Former Labour Cllr Claudia Webbe harrassed a Bunhill resident called Michelle Merritt for over a year. She threatened her with acid and said she would send naked photographs of Ms Merritt to her family.<br><a target="_blank" href="https://www.bbc.co.uk/news/uk-england-leicestershire-54329384">Learn more</a>.</li>
-								<li class="icon solid fa-times-circle"><b>Quitting Their Own Party</b><br>The former Islington Major, <a target="_blank" href="https://www.theguardian.com/politics/2020/oct/11/former-islington-mayor-quits-labour-party-over-racism">Cllr Rakhia Ismail</a>, and <a target="_blank" href="https://www.islingtongazette.co.uk/news/islington-councillor-gary-poole-resigns-from-labour-party-over-alleged-3819464">Cllr Gary Poole</a> have both quit the local Labour party citing racism and antisemitism.</li>
-								<li class="icon solid fa-running"><b>Abandoning Their Job Posts</b><br>In Q1 2021, no less than 5 Labour councillors resigned before completing their 4-year elected term, causing the largest by-election event in Islington Council's history.<br><a target="_blank" href="https://www.islington.gov.uk/about-the-council/voting-and-elections/by-elections-2021">Learn more</a>.</li>
-								<li class="icon solid fa-car"><b>Not Listening To You</b><br>Labour didn't consult Islington residents on the low-traffic neighbourhoods scheme, resulting in huge crowds protesting in summer 2020 during the coronavirus pandemic.<br><a target="_blank" href="https://www.vice.com/en/article/m7aqj8/low-traffic-neighbourhoods-islington-protest">Learn more</a>.</li>
-								<li class="icon solid fa-vote-yea"><b>Hindering The Democratic Process</b><br>Labour started campaigning in Bunhill 6 weeks before the by-election was officially announced, giving them an unfair advantage.<br><a target="_blank" href="https://islingtonnow.co.uk/bunhill-by-election-on-brink/">Learn more</a>.</li>
-							</ul>
-						</div>
-					</section> -->
-
-      <!-- <section id="safe">
-						<header>
-							<h2 style="font-size: x-large; background-color: white; padding: 35px; border: #151721 solid 10px; margin-right: -10px;">🔒 👮 🛡️<br>Make Islington Safe.</h2>
-							<p style="font-style: italic; text-align: center; background-color: white; padding: 20px 10px 0px 10px;; margin: 0;">
-								Nicholas Henry (33) - <b>stabbed to death.</b>
-								<br>Jun 23, 2012 in Charterhouse Street, Farringdon.
-								<br><br>
-							</p>
-							<p style="font-style: italic; text-align: center; background-color: white; padding: 0px 10px 20px 10px;;">
-								Steve Narvaez-Jara (20) - <b>stabbed to death.</b>
-								<br>Jan 1, 2018 in Bartholomew Court, Old Street.
-							</p>
-						</header>
-						<div class="content">
-							<p style="font-size: x-large;"><strong>I want to make Islington a safe place for you and your family.</strong></p>
-							<ul class="feature-icons">
-								<li class="icon solid fa-skull"><b>No More Knife Crime</b><br>There have been 27 fatal stabbings in Islington in the last 10 years. I'll hold the council to account and push to solve this difficult issue.<br><a target="_blank" href="https://www.islingtongazette.co.uk/news/crime/islington-knife-crime-victims-since-ben-kinsella-s-death-3797000">Learn more</a>.</li>
-								<li class="icon solid fa-cloud"><b>Healthy Clean Air</b><br>Our toxic air is causing strokes, asthma, cancer, diabetes and other diseases. It's also impacting the lung development of our children.<br><a target="_blank" href="https://www.addresspollution.org/">Learn more</a>.</li>
-								<li class="icon solid fa-mask"><b>Tackling Theft</b><br>In Feb 2021 there were 16 residential burglaries and 9 miscellaneous thefts reported in Bunhill, concentrated in the Old Street area.<br><a target="_blank" href="https://www.met.police.uk/a/your-area/met/islington/bunhill/?tab=StatsAndPreventionAdvice&topreportedcrimes=residentialburglary">Learn more</a>.</li>
-								<li class="icon solid fa-pills"><b>Illegal Drug Dealing</b><br>Consuming unknown and unregulated substances is a danger to our health and safety. We need solutions that keep us safe and stop people funding drug gang violence.</li>
-								<li class="icon solid fa-poop"><b>Dog Fouling</b><br>Over lockdown there's been an explosion in dog ownership resulting in more fouling - no one likes dog mess and it's also a health hazard that can cause blindness.<br><a target="_blank" href="https://www.dailymail.co.uk/news/article-2243874/Mother-34-loses-eye-30-years-catching-infection-dog-mess-park.html">Learn more</a>.</li>
-								<li class="icon solid fa-tools"><b>Stopping Rogue Landlords</b><br>Everybody deserves a safe home. Landlords and property managers have a duty of care to the properties their tenants live in, I'll ensure this is enforced.</li>
-							</ul>
-						</div>
-					</section> -->
-
-      <!-- <section id="care">
-						<header>
-							<h2 style="font-size: x-large; background-color: white; padding: 25px; border: #151721 solid 10px; margin-right: -10px; overflow-wrap: break-word;">🌳 🌍 💚<br>Care For Bunhill's Environment</h2>
-						</header>
-						<div class="content">
-							<p style="font-size: x-large;"><strong>When we care for the environment, we care for ourselves.</strong></p>
-							<p style="font-size: large;">I want Islington to be a clean and safe place to live for all.<br>Did you know that 4 out of the top 5 greenest councils are run by Liberal Democrats?</p>
-							<ul class="feature-icons">
-								<li class="icon solid fa-biking"><b>People-friendly Streets</b><br>I cycle and walk everywhere I go - it's better for our health, the environment and our wallets. I support LTNs with proper consultation and implementation.<br><a target="_blank" href="https://www.liberalislington.com/labour_s_ltn_answers_only_raise_more_questions">Learn more</a>.</li>
-								<li class="icon solid fa-tree"><b>Planting More Trees</b><br>I support a greener Islington - one with more canopy cover that improves our streetscaping and helps the environment.</li>
-								<li class="icon solid fa-drumstick-bite"><b>Food Waste Recycling For All</b><br>25% of households in Islington are still unable to recycle food waste, including my building! I'll push the council to ensure 100% of households can recycle their food waste.</li>
-								<li class="icon solid fa-trash"><b>Litter & Overflowing Bins</b><br>Trash and recycling overflowing from bins is a common sight in Bunhill - due to the Labour council not running a suitable collection service.</li>
-							</ul>
-							<div class="content">
-								<div class="gallery">
-									<a style="margin-left: 0" href="images/overflowing-recycling-bins-in-bunhill.jpg" class="landscape"><img src="images/overflowing-recycling-bins-in-bunhill.jpg" alt="Recycling bins overflowing on the corner of Bath Street and Galway Street" /></a>
-									<p style="font-style: italic; text-align: center; width:100%; background-color: #151721; color: white; padding: 10px 10px 20px 10px;">
-										Recycling bins overflowing on the corner of Bath Street and Galway Street.
-									</p>
-								</div>
-							</div>
-						</div>
-					</section> -->
-
       <section id="maxx">
         <header>
-          <h2
-            style="
-              font-size: x-large;
-              background-color: white;
-              padding: 35px;
-              border: #151721 solid 10px;
-              margin-right: -10px;
-            "
-          >
-            👋 😄 👨‍💻<br />Who Am I? Get To Know Me!
+          <h2 class="section-title">
+            <span aria-hidden="true">👋 😄 👨‍💻<br /></span>Who Am I? Get To Know
+            Me!
           </h2>
-          <div style="background-color: white; padding: 20px">
-            <span class="image main" style="margin: 0"
-              ><img src="images/summer.webp" alt=""
+          <div class="photo-card">
+            <span class="image main"
+              ><img
+                src="images/summer.webp"
+                alt="Maxx, Kate Pothalingam and Victoria Collins out campaigning on a sunny street, holding leaflets"
+                loading="lazy"
             /></span>
           </div>
-          <p
-            style="
-              font-style: italic;
-              text-align: center;
-              background-color: white;
-              padding: 0px 10px 20px 10px;
-            "
-          >
+          <p class="photo-caption">
             Maxx with Islington activists Kate Pothalingam and Victoria Collins.
           </p>
         </header>
@@ -488,17 +538,21 @@
               <a href="images/maxx-river-background.jpg"
                 ><img
                   src="images/maxx-river-background.webp"
-                  alt="Maxx with river background"
+                  alt="Maxx sitting by a canal"
+                  loading="lazy"
               /></a>
               <a href="images/maxx-formal.jpg"
-                ><img src="images/maxx-formal.webp" alt="Maxx in a suit"
+                ><img
+                  src="images/maxx-formal.webp"
+                  alt="Maxx in a suit"
+                  loading="lazy"
               /></a>
             </div>
           </div>
           <p>
             I grew up in a London commuter town where I attended a local
             comprehensive. Due to coming from a low-income household, I received
-            busaries and grants to attend the University of Oxford, where I
+            bursaries and grants to attend the University of Oxford, where I
             studied Cell and Systems Biology.
           </p>
           <p>
@@ -517,7 +571,8 @@
               <a href="images/maxx-and-kate-working-large.jpg" class="landscape"
                 ><img
                   src="images/maxx-and-kate-working.webp"
-                  alt="Maxx & Kate working"
+                  alt="Maxx and Kate working on laptops in a café"
+                  loading="lazy"
               /></a>
             </div>
           </div>
@@ -539,32 +594,10 @@
 
       <section id="map">
         <header>
-          <h2
-            style="
-              font-size: x-large;
-              background-color: white;
-              padding: 35px;
-              border: #151721 solid 10px;
-              margin-right: -10px;
-            "
-          >
-            🤔 📍 🗳️<br />Where Exactly Is St Mary's & St James' Ward?
+          <h2 class="section-title">
+            <span aria-hidden="true">🤔 📍 🗳️<br /></span>Where Exactly Is St
+            Mary's & St James' Ward?
           </h2>
-          <!-- <div style="background-color: white; padding: 20px">
-            <span class="image main" style="margin: 0"
-              ><img src="images/candidates.webp" alt=""
-            /></span>
-          </div>
-          <p
-            style="
-              text-align: center;
-              background-color: white;
-              padding: 0px 10px 20px 10px;
-            "
-          >
-            <span style="font-style: italic"></span>St Mary's & St James'
-            candidates Kate Pothalingam, Terry Stacy and Maxx Turing.
-          </p> -->
         </header>
         <div class="content">
           <p style="font-size: large">
@@ -579,8 +612,11 @@
           </p>
           <iframe
             src="https://www.google.com/maps/d/embed?mid=1-6_UrSq67yRwDO4iF_nBfjvYI9oTnH10"
+            title="Map of St Mary's & St James' Ward, Islington"
             width="100%"
             height="480"
+            style="border: 0"
+            loading="lazy"
           ></iframe>
 
           <p>
@@ -593,45 +629,25 @@
               >whocanivotefor.co.uk</a
             >
           </p>
-
-          <!-- <p>Bunhill borders the following areas:</p>
-							<ul class="feature-icons">
-								<li class="icon solid fa-biking">St Peter's & Canalside Ward (North)<br>London Brough of Islington</li>
-								<li class="icon solid fa-building">Hoxton West Ward (North-east)<br>London Borough of Hackney</li>
-								<li class="icon solid fa-coffee">Clerkenwell Ward (West)<br>London Brough of Islington</li>
-								<li class="icon solid fa-glass-cheers">Hoxton East & Shoreditch Ward (East)<br>London Borough of Hackney</li>
-								<li class="icon solid fa-chess-rook">City of London (South)<br>City of London Corporation</li>
-							</ul> -->
         </div>
       </section>
 
       <section id="register">
         <header>
-          <h2
-            style="
-              font-size: x-large;
-              background-color: white;
-              padding: 35px;
-              border: #151721 solid 10px;
-              margin-right: -10px;
-            "
-          >
-            🤔 ❓ 🗳️<br />Can I Vote?
+          <h2 class="section-title">
+            <span aria-hidden="true">🤔 ❓ 🗳️<br /></span>Can I Vote?
           </h2>
-          <div style="background-color: white; padding: 20px">
-            <span class="image main" style="margin: 0"
-              ><img src="images/night.webp" alt=""
+          <div class="photo-card">
+            <span class="image main"
+              ><img
+                src="images/night.webp"
+                alt="Terry Stacy, Kate Pothalingam and Maxx Turing holding campaign leaflets at night"
+                loading="lazy"
             /></span>
           </div>
-          <p
-            style="
-              text-align: center;
-              background-color: white;
-              padding: 0px 10px 20px 10px;
-            "
-          >
-            <span style="font-style: italic"></span>St Mary's & St James'
-            candidates Terry Stacy, Kate Pothalingam and Maxx Turing.
+          <p class="photo-caption">
+            St Mary's & St James' candidates Terry Stacy, Kate Pothalingam and
+            Maxx Turing.
           </p>
         </header>
         <div class="content">
@@ -653,19 +669,14 @@
             The deadline to register to vote for the 5 May 2022 elections is
             <b>midnight on Thursday, 14 April 2022</b>.
           </p>
-          <a
-            style="margin: 0px 10px 0px 0px"
-            target="_blank"
-            href="https://register.votemaxx.com/"
-          >
-            <button
-              style="width: 194px"
-              class="btn btn-primary btn-xl text-uppercase"
+          <div class="cta-group">
+            <a
+              class="button cta"
+              target="_blank"
+              href="https://register.votemaxx.com/"
+              >Register to Vote</a
             >
-              Register to Vote
-            </button>
-          </a>
-          <br /><br />
+          </div>
           <p>
             If you're already registered to vote, you can request to vote early
             using a
@@ -677,16 +688,14 @@
             The deadline to apply for a postal vote for the 5 May 2022 elections
             is <b>5:00pm on Tuesday, 19 April 2022</b>.
           </p>
-          <a
-            style="margin: 0px 10px 0px 0px"
-            target="_blank"
-            href="https://postal-vote-form.votemaxx.com/"
-          >
-            <button class="btn btn-primary btn-xl text-uppercase">
-              Request Postal Vote
-            </button>
-          </a>
-          <br /><br />
+          <div class="cta-group">
+            <a
+              class="button cta"
+              target="_blank"
+              href="https://www.gov.uk/apply-postal-vote"
+              >Request Postal Vote</a
+            >
+          </div>
           <p>
             If you'd like someone to vote on your behalf, you can appoint
             someone to
@@ -698,235 +707,59 @@
             The deadline to apply for a proxy vote for the 5 May 2022 elections
             is <b>5:00pm on Tuesday, 26 April 2022</b>.
           </p>
-          <a
-            style="margin: 0px 10px 0px 0px"
-            target="_blank"
-            href="https://proxy-vote-form.votemaxx.com/"
-          >
-            <button class="btn btn-primary btn-xl text-uppercase">
-              Request Proxy Vote
-            </button>
-          </a>
-          <br /><br />
+          <div class="cta-group">
+            <a
+              class="button cta"
+              target="_blank"
+              href="https://www.gov.uk/apply-proxy-vote"
+              >Request Proxy Vote</a
+            >
+          </div>
         </div>
       </section>
 
-      <!-- <section id="help">
-						<header>
-							<h2 style="font-size: x-large; background-color: white; padding: 35px; border: #151721 solid 10px; margin-right: -10px;">🥺 🙏 😍<br>Can you help?</h2>
-						</header>
-						<div class="content">
-							<p>Campaigns aren't won by one person alone, if you'd like to support me I'd love your help!</p>
-							<a style="margin: 0px 10px 0px 0px;" target="_blank" href="https://help.votemaxx.com">
-								<button class="btn btn-primary btn-xl text-uppercase">
-									Help the campaign
-								</button>
-							</a>
-							<br><br>
-						</div>
-					</section> -->
-
-      <!-- <section id="postal-vote">
-						<header>
-							<h2 style="font-size: x-large; background-color: white; padding: 35px; border: #151721 solid 10px; margin-right: -10px;">🙌 ✉️ 📮<br>Request A Postal Vote</h2>
-							<div>
-								<form
-								id="contactForm"
-								method="POST"
-								action="https://form.taxi/s/f96ee40k"
-								>
-									<div class="row" style="margin: auto;">
-										<input
-											class="form-control"
-											id="first-name"
-											type="text"
-											name="first-name"
-											placeholder="First Name *"
-											required="required"
-										/>
-										<p class="help-block text-danger" style="margin:0"></p>
-									</div>
-
-									<div class="row" style="margin: auto;">
-										<input
-											class="form-control"
-											id="last-name"
-											type="text"
-											name="last-name"
-											placeholder="Last Name *"
-											required="required"
-										/>
-										<p class="help-block text-danger" style="margin: 0"></p>
-									</div>
-
-									<div class="row" style="margin: auto;">
-										<input
-											class="form-control"
-											id="email"
-											type="email"
-											name="_replyto"
-											placeholder="Email *"
-											required="required"
-										/>
-										<p class="help-block text-danger"></p>
-									</div>
-
-									<div class="row" style="margin: auto;">
-										<div id="postcode_lookup"  style="width: 100%; padding:0">
-										</div>
-										<p></p>
-									</div>
-
-									<div class="row" style="margin: auto;">
-											<input type="text" class="form-control" id="line1" name="line1" placeholder="First Address Line *" required="required">
-											<p class="help-block text-danger" style="margin: 0"></p>
-									</div>
-
-									<div class="row" style="margin: auto;">
-											<input type="text" class="form-control" id="line2" name="line2" placeholder="Second Address Line">
-									</div>
-
-									<div class="row" style="margin: auto;">
-											<input type="text" class="form-control" id="line3" name="line3" placeholder="Third Address Line">
-									</div>
-
-									<div class="row" style="margin: auto;">
-											<input type="text" class="form-control" id="town" name="town" placeholder="Town/City">
-									</div>
-
-									<div class="row" style="margin: auto;">
-											<input type="text" class="form-control" id="county" name="county" placeholder="County">
-									</div>
-									
-									<div class="row" style="margin: auto;">
-											<input type="text" class="form-control" id="postcode" name="postcode" placeholder="Postcode *" required="required">
-											<p class="help-block text-danger"></p>
-									</div>
-
-									<div class="row">
-										<div class="clearfix"></div>
-										<div class="text-center" style="padding: 0px!important; margin: auto;">
-											<div id="success" style="padding: 0px!important"></div>
-											<button
-												id="sendMessageButton"
-												class="btn btn-primary btn-xl text-uppercase"
-												type="submit"
-												value="Send"
-											>
-											Request Postal Vote
-											</button>
-										</div>
-									</div>
-								</form>
-							</div>
-
-
-							<script>
-							$('#postcode_lookup').getAddress(
-									{
-									api_key: '60-cim0E2Uuzw6q-hPOdtw30940',  
-									output_fields:{
-											line_1: '#line1',
-											line_2: '#line2',
-											line_3: '#line3',
-											post_town: '#town',
-											county: '#county',
-											postcode: '#postcode'
-									}
-							});
-							</script>
-
-						</header>
-						<div class="content" style="min-height: 300px;">
-							<span class="image fill" data-position="center"><img src="images/maxx-ec1-mural-landscape.jpg" alt="Landscape of Maxx standing in front of the EC1 Mural" /></span>
-						</div>
-					</section> -->
-
       <section id="contact">
         <header>
-          <h2
-            style="
-              font-size: x-large;
-              background-color: white;
-              padding: 35px;
-              border: #151721 solid 10px;
-              margin-right: -10px;
-            "
-          >
-            📞 ✉️ 📱<br />Get In Touch
+          <h2 class="section-title">
+            <span aria-hidden="true">📞 ✉️ 📱<br /></span>Get In Touch
           </h2>
         </header>
-        <!-- <div class="content">
-							<p><strong>What local issue do you care about?</strong> I'll get back to you ASAP - I want to help.</p>
-							<form
-              id="contactForm"
-              method="POST"
-              action="https://form.taxi/s/w71f9me0"
-            >
-								<div class="fields">
-									<div class="field half">
-										<input type="text" name="name" id="name" placeholder="Name" />
-									</div>
-									<div class="field half">
-										<input type="email" name="email" id="email" placeholder="Email" />
-									</div>
-									<div class="field">
-										<textarea name="message" id="message" placeholder="Message" rows="7"></textarea>
-									</div>
-								</div>
-								<ul class="actions">
-									<li><input type="submit" value="Send Message" class="button primary" /></li>
-								</ul>
-							</form>
-						</div> -->
 
         <div class="content" style="min-height: 300px">
           <span class="image fill" data-position="center"
-            ><img src="images/town-hall-trio.webp" alt=""
+            ><img
+              src="images/town-hall-trio.webp"
+              alt="Maxx Turing, Kate Pothalingam and Terry Stacy outside Islington Town Hall"
+              loading="lazy"
           /></span>
         </div>
         <br />
         <footer>
-          <a
-            style="margin: 0px 10px 0px 0px"
-            target="_blank"
-            href="https://register.votemaxx.com/"
-          >
-            <button
-              style="width: 194px; margin: 10px 0px 10px 0px"
-              class="btn btn-primary btn-xl text-uppercase"
+          <div class="cta-group">
+            <a
+              class="button cta"
+              target="_blank"
+              href="https://register.votemaxx.com/"
+              >Register to Vote</a
             >
-              Register to Vote
-            </button>
-          </a>
-          <a
-            style="margin: 0px 0px 0px 0px"
-            target="_blank"
-            href="https://donate.votemaxx.com/"
-          >
-            <button
-              style="width: 194px; margin: 10px 0px 10px 0px"
-              class="btn btn-primary btn-xl text-uppercase"
+            <a
+              class="button cta"
+              target="_blank"
+              href="https://donate.votemaxx.com/"
+              >Donate to Maxx</a
             >
-              Donate to Maxx
-            </button>
-          </a>
-          <br /><br />
+          </div>
           <ul class="items">
-            <!-- <li>
-              <h3>Call Maxx <i class="fas fa-phone"></i></h3>
-              <a href="tel:#"></a>
-            </li> -->
             <li>
-              <h3>Email Maxx <i class="far fa-envelope"></i></h3>
+              <h3>Email Maxx <i class="far fa-envelope" aria-hidden="true"></i></h3>
               <a href="mailto:yes@votemaxx.com">yes@votemaxx.com</a>
             </li>
             <li>
-              <h3>Follow Maxx <i class="fas fa-hashtag"></i></h3>
+              <h3>Follow Maxx <i class="fas fa-hashtag" aria-hidden="true"></i></h3>
               <ul class="icons">
                 <li>
-                  <a target="_blank" href="https://x.com/VoteMaxx" class="icon"
-                    ><i class="fa-brands fa-x-twitter"></i
+                  <a target="_blank" href="https://x.com/VoteMaxx" class="icon" aria-label="Maxx on X"
+                    ><i class="fa-brands fa-x-twitter" aria-hidden="true"></i
                     ><span class="label">X</span></a
                   >
                 </li>
@@ -935,7 +768,8 @@
                     target="_blank"
                     href="https://www.instagram.com/VoteMaxx/"
                     class="icon"
-                    ><i class="fa-brands fa-instagram"></i
+                    aria-label="Maxx on Instagram"
+                    ><i class="fa-brands fa-instagram" aria-hidden="true"></i
                     ><span class="label">Instagram</span></a
                   >
                 </li>
@@ -944,7 +778,8 @@
                     target="_blank"
                     href="https://www.facebook.com/VoteMaxx/"
                     class="icon"
-                    ><i class="fa-brands fa-facebook-f"></i
+                    aria-label="Maxx on Facebook"
+                    ><i class="fa-brands fa-facebook-f" aria-hidden="true"></i
                     ><span class="label">Facebook</span></a
                   >
                 </li>
@@ -954,10 +789,24 @@
         </footer>
       </section>
 
-      <!-- Copyright -->
+      <!-- Imprint (required on digital election material) -->
       <div class="copyright">
-        &copy; Published and promoted by Helen Redesdale at 116 St George’s Ave,
-        London, N7 0AH, on behalf of Maxx Turing (Islington Liberal Democrats).
+        <p>
+          Published and promoted by Helen Redesdale at 116 St George’s Ave,
+          London, N7 0AH, on behalf of Maxx Turing (Islington Liberal
+          Democrats).
+        </p>
+        <p class="ga-note">
+          This site uses Google Analytics cookies to count visits.
+          <button
+            type="button"
+            class="ga-opt"
+            id="gaOpt"
+            aria-haspopup="dialog"
+          >
+            Cookie settings
+          </button>
+        </p>
       </div>
     </div>
 
@@ -968,5 +817,6 @@
     <script src="assets/js/breakpoints.min.js"></script>
     <script src="assets/js/util.js"></script>
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/cookie-settings.js"></script>
   </body>
 </html>
